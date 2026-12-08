@@ -57,7 +57,7 @@
   <a href="certificates/agentic-coding.pdf"><img
     src="certificates/agentic-coding.png"
     alt="Agentic Coding L1 Certificate"
-    width="170"
+    width="85"
   /></a>
 </p>
 
