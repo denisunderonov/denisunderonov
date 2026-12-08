@@ -27,6 +27,14 @@
 </p>
 
 <p align="center">
+  <a href="certificates/agentic-coding.pdf"><img
+    src="certificates/agentic-coding.png"
+    alt="Agentic Coding L1 Certificate"
+    width="170"
+  /></a>
+</p>
+
+<p align="center">
   <a href="https://stepik.org/cert/3350226?lang=en"><img
     src="https://stepik.org/certificate/a1e54b9569716865cbf177249fcd4c23d392668f.png?language=en&resolution=low"
     alt="Certificate"
@@ -53,11 +61,6 @@
     src="https://sql-academy.org/api/v1/certificate/content/6acfaee5ba263600465b2d40?language=en"
     alt="Certificate"
     width="170"
-  /></a>
-  <a href="certificates/agentic-coding.pdf"><img
-    src="certificates/agentic-coding.png"
-    alt="Agentic Coding L1 Certificate"
-    width="85"
   /></a>
 </p>
 
