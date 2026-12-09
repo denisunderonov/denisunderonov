@@ -65,3 +65,10 @@
   /></a>
 </p>
 
+<p align="center">
+  <a href="certificates/python-academy-6b195f0e.pdf"><img
+    src="certificates/python-academy-6b195f0e.png"
+    alt="Python Academy Certificate"
+    width="170"
+  /></a>
+</p>
