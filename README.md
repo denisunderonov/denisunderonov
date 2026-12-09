@@ -27,7 +27,7 @@
 </p>
 
 <p align="center">
-  <a href="https://stepik.org/cert/3350226?lang=en"><img
+  <a href="certificates/stepik-certificate-254944-a1e54b9.pdf"><img
     src="https://stepik.org/certificate/a1e54b9569716865cbf177249fcd4c23d392668f.png?language=en&resolution=low"
     alt="Certificate"
     width="170"
@@ -39,7 +39,7 @@
     width="170"
     align="middle"
   /></a>
-  <a href="https://sql-academy.org/ru/check-certificate/6ab6b6b2a747500040c5eb3e?language=en"><img
+  <a href="certificates/certificate-6ab6b6b2a747500040c5eb3e.pdf"><img
     src="https://sql-academy.org/api/v1/certificate/content/6ab6b6b2a747500040c5eb3e?language=en"
     alt="Certificate"
     width="170"
@@ -48,17 +48,17 @@
 </p>
 
 <p align="center">
-  <a href="https://sql-academy.org/ru/check-certificate/6abaafffa747500040eda238?language=en"><img
+  <a href="certificates/certificate-6abaafffa747500040eda238.pdf"><img
     src="https://sql-academy.org/api/v1/certificate/content/6abaafffa747500040eda238?language=en"
     alt="Certificate"
     width="170"
   /></a>
-  <a href="https://python-academy.org/ru/check-certificate/6acfad40993db1003a9f9ca9?language=en"><img
+  <a href="certificates/certificate-6acfad40993db1003a9f9ca9.pdf"><img
     src="https://python-academy.org/api/v1/certificate/content/6acfad40993db1003a9f9ca9?language=en"
     alt="Certificate"
     width="170"
   /></a>
-  <a href="https://sql-academy.org/ru/check-certificate/6acfaee5ba263600465b2d40?language=en"><img
+  <a href="certificates/certificate-6acfaee5ba263600465b2d40.pdf"><img
     src="https://sql-academy.org/api/v1/certificate/content/6acfaee5ba263600465b2d40?language=en"
     alt="Certificate"
     width="170"
