@@ -64,7 +64,6 @@
   <a href="https://opencode.ai/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/opencode.svg" alt="OpenCode" title="OpenCode" width="42" height="42" /></a>&nbsp;&nbsp;
   <a href="https://www.deepseek.com/"><img src="https://cdn.jsdelivr.net/npm/simple-icons@latest/icons/deepseek.svg" alt="DeepSeek" title="DeepSeek" width="42" height="42" /></a>
 </p>
-<p align="center">Codex · OpenCode · DeepSeek</p>
 
 <p align="center">
   <a href="https://leetcode.com/u/denisunderonov/">
