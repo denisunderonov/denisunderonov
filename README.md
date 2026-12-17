@@ -1,7 +1,3 @@
-<h2 align="center">Технологии</h2>
-
-<p align="center">Языки, библиотеки и инструменты, с которыми я работал в проектах и учебных задачах.</p>
-
 <h3 align="center">Frontend</h3>
 
 <p align="center">
