@@ -78,7 +78,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="42" height="42" />&nbsp;&nbsp;
 </p>
 
-<h3 align="center">Дизайнh3>
+<h3 align="center">Дизайн<h3>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="42" height="42" />&nbsp;&nbsp;
