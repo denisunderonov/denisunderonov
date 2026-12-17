@@ -50,6 +50,13 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="42" height="42" />&nbsp;&nbsp;
 </p>
 
+<h3 align="center">Компьютерные сети</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/npm/@carbon/icons@11/svg/32/tcp-ip-service.svg" alt="TCP/IP" title="TCP/IP" width="42" height="42" /><br />
+  TCP/IP
+</p>
+
 <p align="center">
   <a href="https://leetcode.com/u/denisunderonov/">
     <img
