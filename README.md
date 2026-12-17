@@ -17,7 +17,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/webpack/webpack-original.svg" alt="Webpack" title="Webpack" width="42" height="42" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/axios/axios-plain.svg" alt="Axios" title="Axios" width="42" height="42" />&nbsp;&nbsp;
 </p>
-<p align="center">HTML5 · CSS3 · JavaScript · TypeScript · React · Next.js · React Router · Material UI · Vite · Webpack · Parcel · Axios · EJS</p>
 
 <h3 align="center">Backend</h3>
 
@@ -33,7 +32,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" alt="Laravel" title="Laravel" width="42" height="42" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sequelize/sequelize-original.svg" alt="Sequelize" title="Sequelize" width="42" height="42" />&nbsp;&nbsp;
 </p>
-<p align="center">Python · Flask · Django · Django REST Framework · Node.js · Express · Go · PHP · Laravel · Sequelize · Tkinter</p>
 
 <h3 align="center">DS &amp; ML</h3>
 
@@ -46,7 +44,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/seaborn/seaborn-original.svg" alt="Seaborn" title="Seaborn" width="42" height="42" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jupyter/jupyter-original.svg" alt="Jupyter" title="Jupyter" width="42" height="42" />&nbsp;&nbsp;
 </p>
-<p align="center">Python · NumPy · pandas · scikit-learn · Matplotlib · Seaborn · Jupyter · GeoPandas · Geopy · joblib · tqdm · Requests · Beautiful Soup</p>
 
 <h3 align="center">Базы данных</h3>
 
@@ -55,7 +52,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="42" height="42" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="42" height="42" />&nbsp;&nbsp;
 </p>
-<p align="center">SQL · PostgreSQL · MySQL · SQLite</p>
 
 <h3 align="center">Системное программирование &amp; UNIX</h3>
 
@@ -65,7 +61,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gcc/gcc-original.svg" alt="GCC" title="GCC" width="42" height="42" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" title="Linux" width="42" height="42" />&nbsp;&nbsp;
 </p>
-<p align="center">C · Bash · GCC · Make · UNIX / Linux · curl · jq</p>
 
 <h3 align="center">Тестирование</h3>
 
@@ -74,7 +69,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitest/vitest-original.svg" alt="Vitest" title="Vitest" width="42" height="42" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/playwright/playwright-original.svg" alt="Playwright" title="Playwright" width="42" height="42" />&nbsp;&nbsp;
 </p>
-<p align="center">pytest · unittest · Vitest · Playwright · Check</p>
 
 <h3 align="center">Инструменты разработки</h3>
 
@@ -87,14 +81,12 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/composer/composer-original.svg" alt="Composer" title="Composer" width="42" height="42" />&nbsp;&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="42" height="42" />&nbsp;&nbsp;
 </p>
-<p align="center">Git · GitHub · GitHub Actions · Docker · Docker Compose · npm · pip · Composer · VS Code</p>
 
 <h3 align="center">Дизайн и заметки</h3>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" title="Figma" width="42" height="42" />&nbsp;&nbsp;
 </p>
-<p align="center">Figma · Obsidian</p>
 
 <h3 align="center">Компьютерные сети</h3>
 
