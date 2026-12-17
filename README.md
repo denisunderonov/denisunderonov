@@ -54,7 +54,6 @@
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/npm/@carbon/icons@11/svg/32/tcp-ip-service.svg" alt="TCP/IP" title="TCP/IP" width="42" height="42" /><br />
-  TCP/IP
 </p>
 
 <h3 align="center">AI-инструменты</h3>
