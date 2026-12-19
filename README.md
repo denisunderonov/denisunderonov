@@ -171,4 +171,9 @@
     alt="Python Academy Certificate"
     width="170"
   /></a>
+  <a href="certificates/sheets-academy-6b266b00.pdf"><img
+    src="certificates/sheets-academy-6b266b00.png"
+    alt="Sheets Academy Excel Certificate"
+    width="170"
+  /></a>
 </p>
